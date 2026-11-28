@@ -10,5 +10,6 @@ Copied from [anthropics/skills](https://github.com/anthropics/skills) (commit `e
 | `webapp-testing` | Testing the running app in a browser with Playwright (screenshots, logs) |
 | `web-artifacts-builder` | Building multi-component React/Tailwind/shadcn artifacts (e.g. to install as a desktop app) |
 | `theme-factory` | Ten ready-made colour/font themes, or a custom one |
+| `mcp-builder` | Building MCP servers (connectors) so Claude can use an external API or service |
 
 To update, re-copy the folders from the latest anthropics/skills.
